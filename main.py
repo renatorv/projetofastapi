@@ -7,5 +7,3 @@ from order_routes import order_router
 
 app.include_router(auth_router)
 app.include_router(order_router)
-
-16:41
